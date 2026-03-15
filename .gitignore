@@ -1,33 +1,51 @@
-# Virtual Environment
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
 venv/
 env/
+.env
+*.env
 
-# Python cache
-__pycache__/
-*.pyc
-*.pyo
+# ── ML model weights (too large for GitHub) ──────────────────
+*.pt
+*.pth
+*.bin
+*.safetensors
+src/models/
+backend/models/
 
-# VS Code
-.vscode/
+# ── Node / React ──────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+build/
+frontend/build/
+.npm
 
-# ML artifacts
-artifacts/
-checkpoints/
+# ── Database ──────────────────────────────────────────────────
+*.sql.backup
+*.dump
 
-# Large models
-models/*.bin
-models/*.pt
-models/*.pkl
+# ── Secrets — NEVER push these ────────────────────────────────
+.env
+.env.local
+.env.production
+secrets.py
+config.py
 
-# Logs
-*.log
-
-# OS files
+# ── OS files ─────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Environment variables
-.env
-# ClinicalBERT models
-data/clinicalbert_final/
-data/clinicalbert_results/
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user

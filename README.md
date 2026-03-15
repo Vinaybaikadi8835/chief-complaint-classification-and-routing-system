@@ -223,16 +223,37 @@ Gastrointestinal Disorder
 
 ---
 
-## ▶️ How To Run
+# AI Hospital Appointment System
+
+AI-powered hospital appointment management using NLP + ClinicalBERT.
+
+## Tech Stack
+- **Backend**: FastAPI + Python
+- **Frontend**: React + Material UI
+- **Database**: PostgreSQL
+- **ML**: ClinicalBERT (HuggingFace)
+
+## Setup
+
+### Backend
+```bash
+cd backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+### Frontend
+```bash
+cd frontend
+npm install
+npm start
+```
+
+
+
+## ▶️ How To Run only the model
 
 ### Step 1: Clone Repository
-
-```
-git clone https://github.com/YOUR_USERNAME/chief-complaint-classification.git
-cd chief-complaint-classification
-```
-
----
 
 ### Step 2: Create Virtual Environment (Recommended)
 
@@ -325,7 +346,7 @@ python src/ml_baseline.py
 
 ## 👨‍💻 Author
 
-**Vikas Bazarla**  
+**Baikadi Vinay**  
 AI/ML Engineer | NLP Enthusiast  
 Focused on scalable healthcare AI systems
 

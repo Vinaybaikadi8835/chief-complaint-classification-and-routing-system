@@ -1,0 +1,3 @@
+E:\Capstone\project\chief-complaint-classification\backend> uvicorn main:app --reload --port 8000
+E:\Capstone\project\chief-complaint-classification\frontend> npm start
+E:\Capstone\project\chief-complaint-classification\src> streamlit run demo_app.py
